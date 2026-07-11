@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="villagertalk"
+version="1.0.0"
+displayName="VillagerTalk"
+logoFile="villagertalk.png"
+credits="Created by zxcendox & DeepSeek"
+authors="zxcendox"
+description='''
+Мод добавляет живых собеседников в Minecraft. 
+'''
+
+[[dependencies.villagertalk]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.villagertalk]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
